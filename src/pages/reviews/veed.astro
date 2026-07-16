@@ -12,6 +12,7 @@ import Alternatives from "../../components/reviews/Alternatives.astro";
 import FAQ from "../../components/reviews/FAQ.astro";
 import FinalVerdict from "../../components/reviews/FinalVerdict.astro";
 import AffiliateCTA from "../../components/reviews/AffiliateCTA.astro";
+import WhyTrust from "../../components/reviews/WhyTrust.astro";
 ---
 
 <MainLayout title="VEED Review">
@@ -28,7 +29,14 @@ import AffiliateCTA from "../../components/reviews/AffiliateCTA.astro";
 
 <ScoreBreakdown />
 
-<BestFor />
+<BestFor
+  bestFor={[
+    "YouTubers",
+    "Content Creators",
+    "Freelancers",
+    "Marketing Teams",
+  ]}
+/>
 
 <NotFor />
 
@@ -37,6 +45,8 @@ import AffiliateCTA from "../../components/reviews/AffiliateCTA.astro";
 <FAQ />
 
 <FinalVerdict />
+
+<WhyTrust />
 
 <AffiliateCTA />
 
