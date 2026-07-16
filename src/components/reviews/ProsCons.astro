@@ -1,6 +1,10 @@
+---
+const { pros = [], cons = [] } = Astro.props;
+---
+
 <section class="mx-auto max-w-5xl px-6 pb-20">
 
-  <h2 class="mb-10 text-4xl font-bold text-center">
+  <h2 class="mb-10 text-center text-4xl font-bold">
     Pros & Cons
   </h2>
 
@@ -15,15 +19,9 @@
 
       <ul class="space-y-4 text-gray-700">
 
-        <li>✔ Very easy to use</li>
-
-        <li>✔ Excellent AI subtitles</li>
-
-        <li>✔ Browser-based editor</li>
-
-        <li>✔ Fast rendering and exports</li>
-
-        <li>✔ Great for beginners</li>
+        {pros.map((pro) => (
+          <li>✔ {pro}</li>
+        ))}
 
       </ul>
 
@@ -38,11 +36,9 @@
 
       <ul class="space-y-4 text-gray-700">
 
-        <li>✖ Limited free plan</li>
-
-        <li>✖ Some AI features require paid plans</li>
-
-        <li>✖ Internet connection required</li>
+        {cons.map((con) => (
+          <li>✖ {con}</li>
+        ))}
 
       </ul>
 
